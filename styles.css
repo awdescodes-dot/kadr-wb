@@ -92,7 +92,8 @@ a:hover { color: var(--teal-deep); }
 
 .header-nav {
   display: flex;
-  gap: 0.4rem;
+  align-items: center;
+  gap: 1rem;
 }
 
 .nav-link {
@@ -421,3 +422,39 @@ textarea {
   .hero { padding-top: 2.2rem; }
   .steps { grid-template-columns: 1fr; }
 }
+
+a.nav-link {
+  background: none;
+  border: 0;
+  font: inherit;
+  color: var(--teal);
+  cursor: pointer;
+  text-decoration: none;
+  padding: 0;
+}
+a.nav-link:hover { color: var(--teal-deep); }
+
+.ideas {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.7rem;
+}
+.ideas li {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.9rem 1rem;
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.ideas-name {
+  font-weight: 650;
+  color: var(--ink);
+  text-decoration: none;
+}
+a.ideas-name { color: var(--teal); }
+a.ideas-name:hover { color: var(--teal-deep); }
+.ideas-desc { color: var(--ink-soft); font-size: 0.98rem; }
+#ideas { scroll-margin-top: 1.2rem; }
